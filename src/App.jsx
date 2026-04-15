@@ -4,7 +4,8 @@ import axios from "axios";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
 import RefreshButton from "./components/RefreshButton";
-import Grid from "./components/Grid";
+// import Grid from "./components/Grid";
+import BookGrid from "./components/BookGrid";
 import Loader from "./components/Loader";
 import ErrorBoundary from "./components/ErrorBoundary";
 
@@ -52,7 +53,7 @@ function App() {
         <RefreshButton callback={fetchListings} loading={loading} />
         <main className="flex flex-col items-center justify-center flex-1 w-full px-4 relative">
           {error && <p className="text-red-500">{error}</p>}
-          {loading ? <Loader /> : <Grid listings={listings} />}
+          {loading ? <Loader /> : <BookGrid listings={listings} />}
         </main>
         <Footer />
       </div>
